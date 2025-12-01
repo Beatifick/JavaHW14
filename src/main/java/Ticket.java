@@ -41,7 +41,7 @@ public class Ticket implements Comparable<Ticket> {
 
     @Override
     public int compareTo(Ticket other) {
-        return this.price - other.price; // сортировка по цене
+        return this.price - other.price;
     }
 
     @Override
